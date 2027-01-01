@@ -1,0 +1,9 @@
+ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+li {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
